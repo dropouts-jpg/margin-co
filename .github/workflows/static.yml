@@ -1,5 +1,5 @@
 
-name: Deploy Margin & Co.
+name: Deploy Danny Crypto Life
 
 on:
   push:
@@ -22,10 +22,10 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Install dependencies
-run: npm install --legacy-peer-deps
+        run: npm install --legacy-peer-deps
 
       - name: Build website
         run: npm run build
