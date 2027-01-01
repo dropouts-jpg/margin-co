@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #070809;
+  --color-surface: #0e1013;
+  --color-surface-elevated: #14171c;
+  --color-hairline: #20242b;
+  --color-hairline-strong: #2c313b;
+  --color-lime-accent: #a5ff43;
+  --color-lime-accent-hover: #b8ff69;
+  --color-ink: #f4f6f8;
+  --color-ink-muted: #98a0ad;
+  --color-ink-subtle: #68707d;
+  --color-loss: #f05252;
+  --color-warn: #f5a623;
+}
+
+@layer base {
+  html {
+    background-color: #070809;
+    color: #f4f6f8;
+    font-family: var(--font-sans);
+    color-scheme: dark;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #070809;
+    color: #f4f6f8;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+  }
+
+  :focus-visible {
+    outline: 2px solid #a5ff43;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle institutional scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070809;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #20242b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #303640;
+}
