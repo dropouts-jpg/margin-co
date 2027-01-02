@@ -1,6 +1,6 @@
 import { FormEvent, useMemo, useState } from 'react';
 import { Check } from 'lucide-react';
-import { formatCurrency } from '.././format';
+import { formatCurrency } from './format';
 import { ExchangeName, MarketType, TradeRecord, TradeSide, TradeStatus } from './types';
 
 interface AddTradeFormProps {
