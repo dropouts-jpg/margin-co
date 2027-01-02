@@ -49,18 +49,17 @@ export interface TradeRecord {
 }
 
 export interface MarketSnapshot {
-  id: string;
   symbol: string;
   name: string;
   price: number;
-  priceChange24hUsd: number;
-  priceChange24hPct: number;
+  change24h: number;
   high24h: number;
   low24h: number;
-  volume24hUsd: number;
-  marketCapUsd: number | null;
-  sparkline: number[] | null;
-  source: 'CoinGecko' | 'Kraken';
+  volume24h: string;
+  fundingRate: string;
+  openInterest: string;
+  sparkline: number[];
+  bias: string;
 }
 
 export interface MonthlyPerformance {
