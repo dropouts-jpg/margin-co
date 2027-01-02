@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { ChevronDown, Menu, X } from 'lucide-react';
-import { PageRoute } from '../types';
+import { PageRoute } from './types';
 
 interface NavbarProps {
   activeRoute: PageRoute;
