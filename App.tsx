@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
-import { Footer } from './components/Footer';
-import { Navbar } from './components/Navbar';
+import { Footer } from './Footer';
+import { Navbar } from './Navbar';
 import {
   INITIAL_EDUCATION,
   INITIAL_MEDIA,
@@ -8,17 +8,17 @@ import {
   INITIAL_SITE_SETTINGS,
   INITIAL_TRADES,
 } from './data/demoData';
-import { useLiveMarkets } from './hooks/useLiveMarkets';
-import { AboutPage } from './pages/AboutPage';
-import { AdminPage } from './pages/AdminPage';
-import { ContactPage } from './pages/ContactPage';
-import { FuturesTradingPage } from './pages/FuturesTradingPage';
-import { HomePage } from './pages/HomePage';
-import { JournalPage } from './pages/JournalPage';
-import { LearnPage } from './pages/LearnPage';
-import { PerformancePage } from './pages/PerformancePage';
-import { ResearchPage } from './pages/ResearchPage';
-import { SpotTradingPage } from './pages/SpotTradingPage';
+import { useLiveMarkets } from './useLiveMarkets';
+import { AboutPage } from './AboutPage';
+import { AdminPage } from './AdminPage';
+import { ContactPage } from './ContactPage';
+import { FuturesTradingPage } from './FuturesTradingPage';
+import { HomePage } from './HomePage';
+import { JournalPage } from './JournalPage';
+import { LearnPage } from './LearnPage';
+import { PerformancePage } from './PerformancePage';
+import { ResearchPage } from './ResearchPage';
+import { SpotTradingPage } from './SpotTradingPage';
 import { PageRoute, ResearchArticle, TradeRecord } from './types';
 
 export default function App() {
