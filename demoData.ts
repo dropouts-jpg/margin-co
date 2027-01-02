@@ -5,15 +5,15 @@ import {
   MonthlyPerformance,
   ResearchArticle,
   TradeRecord,
-} from '../types';
+} from './types';
 
 export const ASSETS = {
-  heroSculpture: '/src/assets/images/hero_market_chart_1798818949704.jpg',
-  macroTower: '/src/assets/images/research_macro_liquidity_1798818949459.jpg',
-  btcStructure: '/src/assets/images/research_btc_structure_1798818951037.jpg',
-  ethDefi: '/src/assets/images/research_eth_defi_1798818950943.jpg',
-  dannyPortrait: '/src/assets/images/danny_portrait_1798818953160.jpg',
-  learnDesk: '/src/assets/images/learn_risk_desk_1798818951127.jpg',
+  heroSculpture: '/margin-co/hero_market_chart_1798818949704.jpg',
+  macroTower: '/margin-co/research_macro_liquidity_1798818949459.jpg',
+  btcStructure: '/margin-co/research_btc_structure_1798818951037.jpg',
+  ethDefi: '/margin-co/research_eth_defi_1798818950943.jpg',
+  dannyPortrait: '/margin-co/danny_portrait_1798818953160.jpg',
+  learnDesk: '/margin-co/learn_risk_desk_1798818951127.jpg',
 } as const;
 
 export const INITIAL_MARKETS: MarketSnapshot[] = [
