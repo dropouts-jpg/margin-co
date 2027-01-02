@@ -1,7 +1,7 @@
 import { ArrowRight } from 'lucide-react';
-import { SafeImage } from '../components/SafeImage';
-import { ASSETS } from '../data/demoData';
-import { PageRoute } from '../types';
+import { SafeImage } from './SafeImage';
+import { ASSETS } from './demoData';
+import { PageRoute } from './types';
 
 interface AboutPageProps {
   onNavigate: (route: PageRoute) => void;
