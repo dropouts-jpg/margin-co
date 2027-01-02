@@ -96,7 +96,7 @@ export default function App() {
       <main className="flex-1">
         {activeRoute === 'home' && (
           <HomePage
-            liveMarkets={liveMarkets}
+            markets={liveMarkets}
             research={research.filter((r) => r.status === 'Published')}
             onNavigate={handleNavigate}
             onSelectResearch={handleSelectResearchFromHome}
