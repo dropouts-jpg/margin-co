@@ -1,8 +1,8 @@
 import { useMemo, useState } from 'react';
 import { ChevronDown } from 'lucide-react';
-import { SafeImage } from '../components/SafeImage';
-import { ASSETS } from '../data/demoData';
-import { EducationModule } from '../types';
+import { SafeImage } from './SafeImage';
+import { ASSETS } from './demoData';
+import { EducationModule } from './types';
 
 interface LearnPageProps {
   modules: EducationModule[];
