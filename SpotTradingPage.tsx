@@ -1,7 +1,7 @@
 import { ArrowRight } from 'lucide-react';
-import { SPOT_FRAMEWORKS } from '../data/demoData';
-import { formatCurrency, formatPrice } from '../lib/format';
-import { PageRoute, TradeRecord } from '../types';
+import { SPOT_FRAMEWORKS } from './demoData';
+import { formatCurrency, formatPrice } from './format';
+import { PageRoute, TradeRecord } from './types';
 
 interface SpotTradingPageProps {
   trades: TradeRecord[];
