@@ -7,7 +7,7 @@ import {
   INITIAL_RESEARCH,
   INITIAL_SITE_SETTINGS,
   INITIAL_TRADES,
-} from './data/demoData';
+} from './demoData';
 import { useLiveMarkets } from './useLiveMarkets';
 import { AboutPage } from './AboutPage';
 import { AdminPage } from './AdminPage';
