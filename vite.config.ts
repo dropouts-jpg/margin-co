@@ -21,10 +21,21 @@ export default defineConfig(() => {
             return;
           }
           const distDir = path.resolve(__dirname, 'dist');
-          const srcAssets = path.resolve(__dirname, 'src/assets');
-          const distAssets = path.resolve(distDir, 'src/assets');
-          if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
-            fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
+          const imageFiles = [
+            'hero_market_chart_1798818949704.jpg',
+            'research_macro_liquidity_1798818949459.jpg',
+            'research_btc_structure_1798818951037.jpg',
+            'research_eth_defi_1798818950943.jpg',
+            'danny_portrait_1798818953160.jpg',
+            'learn_risk_desk_1798818951127.jpg',
+          ];
+          if (fs.existsSync(distDir)) {
+            for (const file of imageFiles) {
+              const source = path.resolve(__dirname, file);
+              if (fs.existsSync(source)) {
+                fs.copyFileSync(source, path.resolve(distDir, file));
+              }
+            }
           }
         },
       },
