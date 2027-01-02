@@ -16,9 +16,9 @@ import {
   YAxis,
 } from 'recharts';
 import { ArrowRight } from 'lucide-react';
-import { MONTHLY_PERFORMANCE, SPOT_VS_FUTURES_DATA } from '../data/demoData';
-import { formatCurrency } from '../lib/format';
-import { PageRoute, TradeRecord } from '../types';
+import { MONTHLY_PERFORMANCE, SPOT_VS_FUTURES_DATA } from './demoData';
+import { formatCurrency } from './format';
+import { PageRoute, TradeRecord } from './types';
 
 interface PerformancePageProps {
   trades: TradeRecord[];
