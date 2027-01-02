@@ -4,10 +4,10 @@ import {
   AreaChart,
   ResponsiveContainer,
 } from 'recharts';
-import { SafeImage } from '../components/SafeImage';
-import { ASSETS } from '../data/demoData';
-import { formatPercent, formatPrice } from '../lib/format';
-import { MarketSnapshot, PageRoute, ResearchArticle } from '../types';
+import { SafeImage } from './SafeImage';
+import { ASSETS } from './demoData';
+import { formatPercent, formatPrice } from './format';
+import { MarketSnapshot, PageRoute, ResearchArticle } from './types';
 
 interface HomePageProps {
   markets: MarketSnapshot[];
