@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Download, RotateCcw, Search, X } from 'lucide-react';
-import { formatCurrency, formatPercent, formatPrice } from '../lib/format';
-import { ExchangeName, MarketType, TradeRecord, TradeSide, TradeStatus } from '../types';
+import { formatCurrency, formatPercent, formatPrice } from './format';
+import { ExchangeName, MarketType, TradeRecord, TradeSide, TradeStatus } from './types';
 
 interface JournalPageProps {
   trades: TradeRecord[];
