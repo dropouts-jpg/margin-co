@@ -21,10 +21,10 @@ import {
   XAxis,
   YAxis,
 } from 'recharts';
-import { AddTradeForm } from '../components/admin/AddTradeForm';
-import { SafeImage } from '../components/SafeImage';
-import { ASSETS, MONTHLY_PERFORMANCE } from '../data/demoData';
-import { formatCurrency, formatPrice } from '../lib/format';
+import { AddTradeForm } from './AddTradeForm';
+import { SafeImage } from './SafeImage';
+import { ASSETS, MONTHLY_PERFORMANCE } from './demoData';
+import { formatCurrency, formatPrice } from './format';
 import {
   AdminSection,
   EducationModule,
@@ -32,7 +32,7 @@ import {
   PageRoute,
   ResearchArticle,
   TradeRecord,
-} from '../types';
+} from './types';
 
 interface SiteSettingsState {
   siteName: string;
