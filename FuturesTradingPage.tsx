@@ -1,8 +1,8 @@
 import { useMemo, useState } from 'react';
 import { ArrowRight } from 'lucide-react';
-import { FUTURES_GUARDRAILS } from '../data/demoData';
-import { formatCurrency, formatPrice } from '../lib/format';
-import { PageRoute, TradeRecord } from '../types';
+import { FUTURES_GUARDRAILS } from './demoData';
+import { formatCurrency, formatPrice } from './format';
+import { PageRoute, TradeRecord } from './types';
 
 interface FuturesTradingPageProps {
   trades: TradeRecord[];
