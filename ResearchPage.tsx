@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
-import { SafeImage } from '../components/SafeImage';
-import { ResearchArticle } from '../types';
+import { SafeImage } from './SafeImage';
+import { ResearchArticle } from './types';
 
 interface ResearchPageProps {
   articles: ResearchArticle[];
